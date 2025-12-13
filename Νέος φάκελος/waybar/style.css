@@ -1,0 +1,111 @@
+
+/*sans-serif */
+
+/*BirdOS 2.0*/
+
+@import "colors.css";
+
+* {
+    border: none;
+    border-radius: 100px;
+    font-family: "JetBrainsMono Nerd Font";
+}
+
+window#waybar {
+    background: @on_surface;
+    opacity: 0.8;
+  }
+
+tooltip {
+  background: @background;
+  border: 1px solid rgba(100, 114, 125, 0.5);
+}
+tooltip label {
+  color: @on_surface;
+}
+
+#workspaces {
+  background: @on_surface;
+  border-width: 2.5px;
+  border-style: solid;
+  border-color: @on_surface; 
+  margin: 5px 7px;
+  border-radius: 7px;
+  font-weight: normal;
+  font-style: normal;
+}
+
+#workspaces button {
+  color: @background;
+  background-color: @primary;
+  border-radius: 7px;
+  padding: 1px 6px;
+  margin: 2px 2px;
+  animation: gradient_f 20s ease-in infinite;
+  transition: all 0.5s cubic-bezier(.55,-0.68,.48,1.682);
+}
+
+
+#workspaces button.active {
+  color: @background;
+  padding: 1px;
+  background-color: @primary;
+  border-radius: 100px;
+  min-width: 50px;
+  animation: gradient_f 20s ease-in infinite;
+  transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682);
+}
+
+
+
+#workspaces button:hover {
+	background-color: @primary;
+  border-radius: 100px;
+ 	padding-left: 5px;
+  padding-right: 5px;
+  animation: gradient_f 20s ease-in infinite;
+  transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682);
+}
+	
+#workspaces button.urgent {
+  padding: 1px 12px; 
+  background-color: @primary; 
+  box-shadow: @error; 
+  border: 3px @error; 
+  animation: urgentBlink 1s linear infinite alternate;
+}
+
+
+@keyframes urgentBlink {
+  to {
+    background-color: @error; 
+  }
+}
+
+#mode, #clock, #battery {
+    padding: 0 10px;
+}
+
+#mode {
+    background: #64727D;
+    border-bottom: 3px solid white;
+}
+
+#clock,
+#battery,
+#pulseaudio,
+#custom-swaync,
+#custom-power,
+#custom-appmenu,
+#custom-quick,
+#custom-birdos,
+#network {
+    animation: gradient_f 20s ease-in infinite;
+    transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682);
+    background: @on_surface;
+    margin: 7px;
+    padding: 5px 15px;
+    border-radius: 100px;
+    background-color: @primary; 
+    color: #121212;
+}
