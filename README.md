@@ -95,8 +95,8 @@ NOTE:After typing git clone… is recommend to go to your file manager and follo
 
  4.1. Now download or use the default BirdOS Wallpapers on the Pictures folder(IMPORTANT) 
 
- 4.2. Now go to the terminal and type: swww img ~/Pictures/(your_wallpaper_name.format)and press Enter while also typing
-matugen image~/Pictures/(your_wallpaper_name.format)
+ 4.2. Now go to the terminal and type: swww img /home/(your username)/Pictures/(your_wallpaper_name.format)and press Enter while also typing
+matugen image /home/(your username)/Pictures/(your_wallpaper_name.format)
 
  4.3. Now Press SUPER KEY + M to exit and re-log in back and BOOM is done 👍
 
