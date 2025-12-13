@@ -64,13 +64,13 @@ You will see GRUB at the first boot(and any other)simply wait 5s or press Enter 
 
  makepkg -si
   
- Now install those(Just Press Enter and type your password when is          asking for it!):
+ Now install those(Just Press Enter and type your password when is asking for it!):
 
  yay -S matugen 
 
  yay -S wlogout 
 
-yay -S nerd-fonts    #install them all
+yay -S nerd-fonts   #install them all
 
   3.3. After the installation of the packages is done, type on your terminal: mkdir birdos-dots 
 
