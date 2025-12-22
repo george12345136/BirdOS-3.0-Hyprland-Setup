@@ -53,11 +53,11 @@ You will see GRUB at the first boot(and any other)simply wait 5s or press Enter 
 
 3.0. Install Packages
 
-    3.1. Type: 
+   3.1. Type: 
 
     sudo pacman -Syu to update the packages and sync with them.
 
-    3.2. Then type: 
+   3.2. Then type: 
    
     sudo pacman -S firefox kitty fastfetch pavucontrol swaync hyprlock waybar htop rofi git thunar swww hyprland papirus-icon theme hyprshot
 
